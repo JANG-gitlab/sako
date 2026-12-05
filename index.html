@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="fr" data-saveur="pomme">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SAKO, c'est cool.</title>
+    <meta name="description" content="SAKO, deux saveurs, 33 cl. Pas besoin d'en faire trop : ouvre, savoure, profite.">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="./fonts/waba-dultra.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./fonts/waba-emedium.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-DanqkOjM.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/vendor-IHCr0oeN.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DFNX4XMs.css">
+</head>
+<body>
+    <a class="lien-evitement" href="#manifeste">Aller au contenu</a>
+
+    <div class="preloader" id="preloader" role="status" aria-live="polite">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="cercle" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs>
+            <text><textPath href="#cercle" textLength="480" lengthAdjust="spacing">SAKO, c'est cool. · SAKO, c'est cool. · </textPath></text>
+        </svg>
+        <span class="preloader-pourcentage" id="pourcentage">0 %</span>
+    </div>
+
+    <div class="voile" id="voile" aria-hidden="true"></div>
+    <div id="fond" aria-hidden="true">
+        <div class="fond-calque fond-degrade"></div>
+        <div class="fond-calque fond-creme"></div>
+        <div class="fond-calque fond-encre"></div>
+        <div class="fond-calque fond-vif"></div>
+    </div>
+    <div id="decors" aria-hidden="true"></div>
+    <div id="doodles" aria-hidden="true"></div>
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <header class="entete">
+        <a class="marque" href="#haut" aria-label="SAKO, haut de page">SAKO</a>
+        <nav aria-label="Principal">
+            <div class="selecteur" role="group" aria-label="Choisir la saveur">
+                <button type="button" data-saveur="pomme" aria-pressed="true">Pomme</button>
+                <button type="button" data-saveur="cerise" aria-pressed="false">Cerise</button>
+            </div>
+            <a class="pilule" href="#envers">Making-of</a>
+        </nav>
+    </header>
+
+    <aside class="marges" aria-hidden="true">
+        <p class="marge marge--g">2 saveurs · 33 cl</p>
+        <p class="marge marge--d">0 g de sel · 42 kcal / 100 ml</p>
+    </aside>
+
+    <main>
+        <section class="ecran heros" id="haut" data-fond="degrade" data-pose="3.6 -0.2 0 0.37 0 0.2 1">
+            <h1 class="titre" data-titre aria-label="SAKO, c'est cool.">
+                <span class="derriere">SAKO,</span><span class="derriere">c'est</span><span>cool.</span>
+            </h1>
+            <div class="heros-controle">
+                <button class="fleche" type="button" data-fleche="-1" aria-label="Saveur précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+                <span class="pastille" data-nom>Pomme</span>
+                <button class="fleche" type="button" data-fleche="1" aria-label="Saveur suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+            <a class="pilule heros-lien" href="#pub">Voir le film</a>
+        </section>
+
+        <section class="ecran pub" id="pub" data-fond="encre" data-pose="8.5 0 -1 0.37 0.5 0.1 0.8">
+            <h2 class="titre" data-titre aria-label="Le film">
+                <span>Le film</span>
+            </h2>
+            <div class="pub-cadre">
+                <video class="pub-video" autoplay muted loop playsinline preload="metadata" poster="./video/pub-affiche.jpg" data-portrait="./video/pub-portrait.mp4" aria-label="Film publicitaire SAKO Pomme">
+                    <source src="./video/pub.webm" type="video/webm">
+                    <source src="./video/pub.mp4" type="video/mp4">
+                </video>
+            </div>
+            <p class="legende">[ Rendu 3D · Pomme · 33 cl ]</p>
+        </section>
+
+        <section class="ecran manifeste" id="manifeste" data-fond="creme" data-pose="-4.4 0 0 0.5 1 0 1">
+            <h2 class="titre" data-titre aria-label="Pas besoin d'en faire trop.">
+                <span>Pas besoin</span><span>d'en faire</span><span>trop.</span>
+            </h2>
+            <p class="chapeau chapeau--autocollant">Ouvre, savoure, profite.</p>
+        </section>
+
+        <section class="ecran gout" id="gout" data-fond="degrade" data-pose="4.6 0.1 1 0.58 2 -0.2 1.02">
+            <h2 class="titre" data-titre aria-label="Le goût">
+                <span>Le goût</span>
+            </h2>
+            <article class="arg arg--1">
+                <span class="arg-onglet">Le fruit</span>
+                <img class="arg-picto" src="./fruits/pomme-picto.svg" alt="" data-picto-fruit>
+                <p>Une <span data-fruit>pomme</span> bien franche, rien de plus.</p>
+            </article>
+            <article class="arg arg--2">
+                <span class="arg-onglet">Les bulles</span>
+                <svg class="arg-picto" viewBox="0 0 100 100" aria-hidden="true"><path class="pc" d="M30 40C50 28 76 38 80 62C84 86 62 99 40 95C18 91 6 72 13 54C17 46 22 43 30 40Z"/><path class="pw" d="M24 62C23 54 27 48 34 45C34 52 32 60 29 67C26 68 24 66 24 62Z"/><path class="pc" d="M68 20C78 8 95 14 95 28C95 40 84 46 74 42C65 38 62 27 68 20Z"/><path class="pw" d="M72 26C72 21 76 18 80 18C79 23 77 27 74 30Z"/><path class="pc" d="M82 70C88 64 98 68 98 77C98 85 90 90 84 87C78 84 78 75 82 70Z"/></svg>
+                <p>Fines, vives, juste ce qu'il faut pour que ça pétille.</p>
+            </article>
+            <article class="arg arg--3">
+                <span class="arg-onglet">La fraîcheur</span>
+                <svg class="arg-picto" viewBox="0 0 100 100" aria-hidden="true"><path class="pa" d="M12 38C30 26 50 16 56 17C70 24 84 31 90 37C76 47 62 55 50 60C34 52 22 45 12 38Z"/><path class="pc" d="M12 40C26 49 40 55 48 62L47 93C34 87 20 79 12 72Z"/><path class="pb" d="M53 62C67 53 80 46 90 39L90 75C79 83 65 90 53 94Z"/><path class="pw" d="M24 52C28 55 32 58 35 61L35 74C31 71 27 67 24 63Z"/><path class="pw" d="M62 32C68 30 74 33 78 36C73 38 68 38 62 36Z"/><path class="pt" d="M80 6V22M72 14H88M10 8V18M5 13H15"/></svg>
+                <p>Sortie du frigo, elle fait le reste.</p>
+            </article>
+        </section>
+
+        <section class="ecran saveurs" id="saveurs" data-fond="vif" data-pose="-3.8 0 0.4 0.58 3 0 0.95">
+            <h2 class="titre" data-titre data-vague aria-label="Deux saveurs">
+                <span>Deux</span><span>saveurs</span>
+            </h2>
+            <div class="cartes">
+                <button class="carte carte--1" type="button" data-saveur="pomme"><strong>Pomme</strong>Verte, franche, acidulée.</button>
+                <button class="carte carte--2" type="button" data-saveur="cerise"><strong>Cerise</strong>Profonde, pétillante.</button>
+            </div>
+        </section>
+
+        <section class="ecran etiquette" id="etiquette" data-fond="encre" data-pose="5 0.2 -1 0.13 4 0.16 0.9">
+            <h2 class="titre" data-titre aria-label="Ce qu'il y a dedans">
+                <span>Ce qu'il</span><span>y a dedans</span>
+            </h2>
+            <svg class="croquis" viewBox="0 0 300 520" aria-hidden="true">
+                <g class="croquis-traits">
+                    <path d="M70 124C68 200 66 330 72 432"/>
+                    <path d="M74 120C71 204 69 332 75 428"/>
+                    <path d="M230 124C232 210 234 330 228 432"/>
+                    <path d="M226 120C229 206 231 334 225 428"/>
+                    <path d="M70 124C70 98 230 98 230 124C230 150 70 152 70 124Z"/>
+                    <path d="M82 104C84 90 216 90 218 104"/>
+                    <path d="M72 432C82 456 220 456 228 432"/>
+                    <path d="M132 112C138 100 176 100 180 114C176 126 138 126 132 112Z"/>
+                    <path d="M268 100V448M258 100H280M258 448H280"/>
+                    <path d="M70 490H230M70 480V500M230 480V500"/>
+                </g>
+                <text x="238" y="280" class="croquis-cote" transform="rotate(90 276 280)">115 mm</text>
+                <text x="116" y="516" class="croquis-cote">Ø 66 mm</text>
+            </svg>
+            <dl class="etiquette-detail">
+                <dt>Valeurs nutritionnelles</dt>
+                <dd>Énergie <span data-nutrition="energie"></span></dd>
+                <dd>Glucides <span data-nutrition="glucides"></span>, dont sucres <span data-nutrition="sucres"></span></dd>
+                <dd>Sel <span data-nutrition="sel"></span></dd>
+                <dt>Ingrédients</dt>
+                <dd data-nutrition="ingredients"></dd>
+                <dt>Quantité nette</dt>
+                <dd>33 cl</dd>
+            </dl>
+        </section>
+
+        <section class="ouverture" id="ouverture" data-fond="degrade" data-pose="0 0.6 3 0.5 5 0 0.95 0.9">
+            <div class="ouverture-piege">
+                <h2 class="titre" data-titre aria-label="Tire la languette.">
+                    <span>Tire la</span><span>languette.</span>
+                </h2>
+                <p class="ouverture-indice">[ Continue de scroller ]</p>
+                <svg class="gouttes" aria-hidden="true"></svg>
+                <div class="jus" aria-hidden="true">
+                    <svg class="jus-vague" viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0 50 Q150 0 300 50 T600 50 T900 50 T1200 50 V100 H0Z"/></svg>
+                    <div class="jus-corps"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ecran envers" id="envers" data-fond="vif" data-pose="4.6 -0.3 -0.6 0.13 6 -0.2 0.88">
+            <h2 class="titre" data-titre aria-label="L'envers du décor">
+                <span>L'envers</span><span>du décor</span>
+            </h2>
+            <ul class="envers-liste">
+                <li><h3>L'étiquette à plat</h3><p>De la feuille à la canette qui tourne.</p></li>
+                <li><h3>La DA</h3><p>Deux saveurs, une mascotte, une typo.</p></li>
+                <li><h3>La 3D</h3><p>Le modèle, le dépliage, les rendus.</p></li>
+                <li><h3>La pub</h3><p>De la scène 3D à l'image finale.</p></li>
+            </ul>
+        </section>
+    </main>
+
+    <div class="bandeau" aria-hidden="true">
+        <div class="bandeau-piste">
+            <span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span>
+            <span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span><span>SAKO, c'est cool.</span>
+        </div>
+    </div>
+
+    <footer data-fond="encre" data-pose="2.4 -0.1 2.6 0.37 7 0 1.3">
+        <p class="titre" aria-label="SAKO, c'est cool.">SAKO, c'est cool.</p>
+        <div class="pied-actions">
+            <a class="pilule" href="https://jeanf.alwaysdata.net">Voir le portfolio</a>
+            <button class="pilule" type="button" id="jouer">Jouer avec la mascotte</button>
+        </div>
+        <p class="pied-note">On ne livre pas encore dans l'espace, mais on y réfléchit.</p>
+    </footer>
+
+    <div class="jeu" id="jeu" hidden>
+        <p class="jeu-score" id="jeu-score">0</p>
+        <p class="jeu-aide">Espace ou clic pour sauter · Échap pour quitter</p>
+        <button class="pilule jeu-fermer" type="button" id="jeu-fermer">Fermer</button>
+        <div class="jeu-piste" id="jeu-piste"></div>
+    </div>
+
+</body>
+</html>
